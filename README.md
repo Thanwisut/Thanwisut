@@ -3,9 +3,9 @@
 
 # Hi, I'm Thanwisut 👋
 
-### High school student building in cybersecurity, AI, and web development
+### Independent full-stack developer — websites, web apps and AI agents (cybersecurity is my secondary focus)
 
-I'm currently focused on becoming a strong cybersecurity engineer while combining AI with security automation — learning by shipping real tools, not just reading about them.
+I'm an independent developer from Thailand. Building websites, web apps and AI agents is my main work; cybersecurity and AI are my secondary focus. I learn by shipping real tools, not just reading about them.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://thanwisut-portfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thanwisut)
@@ -15,6 +15,32 @@ I'm currently focused on becoming a strong cybersecurity engineer while combinin
 </div>
 
 ---
+
+## 💼 Hire me — websites, web apps and AI agents
+
+**Independent Full-stack Developer | React · Next.js · TypeScript · Node.js · Supabase**
+
+I take on fixed-scope web work: company and landing sites, internal dashboards and API-connected systems, plus AI
+agents (LINE OA / web chat) that answer from your own data and hand off to a human instead of guessing.
+
+**Packages — ordered and paid inside Fastwork (buyer protection):**
+
+| Package | Price | Order link |
+|---|---|---|
+| Website / landing page | ฿4,900 | https://fastwork.co/user/thanwisut/web-development-46793750 |
+| Website + booking or request flow | ฿9,900 | https://fastwork.co/user/thanwisut/web-development-46793750 |
+| Custom website / web app | ฿12,000 | https://fastwork.co/user/thanwisut/web-development-46793750 |
+| React / Next.js fixes (per point) | from ฿2,900 | https://fastwork.co/user/thanwisut/web-development-33115530 |
+
+- Profile and every package: https://fastwork.co/user/thanwisut
+- Portfolio: https://thanwisut-portfolio.vercel.app — and a demo I built: https://tablecraft-beryl.vercel.app
+- Scope, price and delivery time are confirmed **before** the order is placed. Work starts only after the order is
+  paid and held in Fastwork, and each package includes one revision round.
+- If you order through https://fastwork.co/byob/cfENFX8Tbz my seller-side commission is 0% — you pay exactly the
+  published package price, with no added fees.
+
+**Honest note:** the links above are my own work and demos, not client deliverables — this profile lists no paid
+client engagements yet.
 
 ## 🧭 About Me
 
@@ -105,7 +131,7 @@ It's built around a terminal-first philosophy — a rich TUI (built with [Ink](h
 
 ---
 
-### 🎓 [SiamSec](https://siam-sec.vexr.dev)
+### 🎓 SiamSec — cybersecurity learning platform (private project, not published)
 **Cybersecurity learning platform**
 
 A platform built to make learning ethical hacking, web security, and Linux more structured and hands-on — built with the kind of resource I wished existed when I was starting out. It offers guided learning paths and premium content behind authentication, with a markdown-based content editor on the backend.
@@ -170,7 +196,6 @@ A few smaller repositories (`Spam`, `S7IAM-PHISH`, `nglspam-lnwper`) built while
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thanwisut)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thanwisut2551@gmail.com)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@thanwisutsiamsec)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://web.telegram.org/k/#@Inwper2551)
