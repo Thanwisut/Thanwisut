@@ -18,7 +18,9 @@ I'm an independent developer from Thailand. Building websites, web apps and AI a
 
 ## 💼 Hire me — websites, web apps and AI agents
 
-**Independent Full-stack Developer | React · Next.js · TypeScript · Node.js · Supabase**
+**Independent Full-stack Developer | React · Next.js · TypeScript · Node.js · PostgreSQL · Supabase**
+
+I build practical web applications — company sites, ordering and booking flows, internal dashboards and admin tools — and I finish them: responsive on phone and desktop, checked on a real build before handover, with a scope and a price agreed before the work starts.
 
 I take on fixed-scope web work: company and landing sites, internal dashboards and API-connected systems, plus AI
 agents (LINE OA / web chat) that answer from your own data and hand off to a human instead of guessing.
@@ -113,6 +115,33 @@ Outside of security work, I build web apps, write automation tooling, and create
 
 ## 🚀 Featured Projects
 
+### 📄 [Portfolio — proof sheet](https://thanwisut-portfolio.vercel.app)
+**Personal portfolio built as a case-study sheet**
+
+One page that presents my own work the way I would present a client's: a case file per project — what it is, what it does, the stack, the measurements behind it — with a live demo link and the numbers I actually checked it against. English and Thai, statically exported, no tracking, no cookie banner.
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Static export` `Accessible` EN / TH
+
+---
+
+### 🍜 [TableCraft](https://tablecraft-beryl.vercel.app)
+**Restaurant ordering + kitchen-rail demo — independent project, not a client project**
+
+A Thai-language ordering demo I built to push a complete interaction flow end to end: menu with categories and search, cart with table number and a note to the kitchen, an order chit with ticket id and a prep estimate counted from the slowest dish, a kitchen rail that walks tickets through new → cooking → ready → served, table reservations, and a staff board with today's orders and revenue. It runs entirely in the browser (`localStorage`) — no backend, no accounts, no payment flow.
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Client-side state` `Responsive 390–1440 px`
+
+---
+
+### 🏢 Company Landing Page
+**Cybersecurity services landing page**
+
+A professional landing page built for a cybersecurity-focused brand — service showcase, clean modern UI, fully responsive.
+
+`Next.js` `TailwindCSS`
+
+---
+
 ### 🔴 [REDPILOT](https://github.com/Thanwisut/RedPilot)
 **AI-powered autonomous penetration testing framework**
 
@@ -137,24 +166,6 @@ It's built around a terminal-first philosophy — a rich TUI (built with [Ink](h
 A platform built to make learning ethical hacking, web security, and Linux more structured and hands-on — built with the kind of resource I wished existed when I was starting out. It offers guided learning paths and premium content behind authentication, with a markdown-based content editor on the backend.
 
 `Next.js` `Supabase` `Authentication` `Markdown CMS`
-
----
-
-### 💼 [Digital Identity Card](https://thanwisut-portfolio.vercel.app)
-**Personal portfolio / digital business card**
-
-A modern, minimal personal site that works as a digital identity card — built to look sharp on both desktop and mobile, with a focus on clean motion and responsive layout over heavy visual noise.
-
-`Next.js` `TailwindCSS` `Responsive Design`
-
----
-
-### 🏢 Company Landing Page
-**Cybersecurity services landing page**
-
-A professional landing page built for a cybersecurity-focused brand — service showcase, clean modern UI, fully responsive.
-
-`Next.js` `TailwindCSS`
 
 ---
 
